@@ -1,7 +1,7 @@
 # Menu Editor
 Menu visual editor for **AppData/mpv/menu.conf** and **AppData/mpvw-menu.conf**
 
-## Mpv Menu
+## Mpv Context Menu
 This app directly reads the mpv context menu data, the conf file is **AppData/mpv/menu.conf**
 
 ## Menu Bar
