@@ -7,3 +7,6 @@ This app directly reads the mpv context menu data, the conf file is **AppData/mp
 ## Menu Bar
 The menu bar of this app also supports customization, the conf file is **AppData/mpvw-menu.conf**   
 Uses the same format as mpv's menu.conf (expressions are not supported for now)
+
+## Conf Sample
+https://github.com/ikas-mc/mpv-winui-player/tree/main/data
