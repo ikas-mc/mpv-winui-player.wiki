@@ -8,6 +8,10 @@ _**App> Help Menu > Import Data**_
 _**Note that they are only example configurations and may not suit your needs.**_
 
 ## Download
-### action
+
+mpvw-app-data-sample
+https://github.com/ikas-mc/mpv-winui-player/releases
+
 mpvw-app-data-sample
 https://github.com/ikas-mc/mpv-winui-player/actions/workflows/build.yml
+
