@@ -1,19 +1,11 @@
-# Add custom languages
-
-Download language files shared or export and translate the language file yourself
-
-# Languages List
-
-Share or Downlaod language json
+# Share or Downlaod
 
 https://github.com/ikas-mc/mpv-winui-player/discussions/categories/languages
-
 
 # Import Language
 
 1. View > Language> Import Language
 2. **Restart App**
-
 
 # Export and Translate Language
 
@@ -62,11 +54,6 @@ Save as xx-xx.json
 File name must be **Language Tag** , for example: en-US.json
 
 https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available-language-packs-for-windows?view=windows-11
-
-
-# Manage All Languages 
-
-View > Open App Data Folder , Open languages folder
 
 
 
