@@ -1,3 +1,4 @@
+
 # Share or Downlaod
 
 https://github.com/ikas-mc/mpv-winui-player/discussions/categories/languages
@@ -57,5 +58,9 @@ https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/available
 
 
 
+# Menu Bar and Context Menu
 
+1. The context menu reads mpv data directly, so you need to modify the AppData/mpv/menu.conf file.
+
+2. For the menu bar, you need to modify AppData/mpvw-menu.conf.
 
